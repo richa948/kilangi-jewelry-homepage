@@ -1,0 +1,197 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #000;
+}
+
+.top-bar {
+  background-color: rgb(32, 58, 33);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 20px;
+  font-size: 14px;
+  position: relative;
+}
+
+.top-bar p {
+ 
+  font-weight: bold;
+  font-size: large;
+  color: white;
+}
+
+.socials {
+  position: absolute;
+  right: 20px; /* push icons to the right edge */
+  display: flex;
+  gap: 15px;
+}
+
+.socials i {
+  font-size: 20px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.header {
+  padding: 16px 0;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 30px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+
+.logo {
+  height: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 30px;
+  padding: 6px 10px;
+  gap: 8px;
+}
+
+.search-form i {
+  color: #777;
+}
+
+.search-bar {
+  border: none;
+  outline: none;
+  width: 200px;
+}
+
+
+.nav ul {
+  list-style: none; /* remove bullets */
+  display: flex; /* horizontal layout */
+  justify-content: center; /* center items */
+  gap: 30px; /* spacing between links */
+  padding: 0;
+  margin: 0;
+}
+
+.nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.hero {
+  height: 90vh;
+  background-image: url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+}
+
+.hero-content {
+  max-width: 500px;
+  color: #fff;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+.hero-btn {
+  background: #000;
+  color: #fff;
+  padding: 12px 28px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.products {
+  padding: 80px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 60px 80px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.footer a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+
+  .header-content {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 40px 24px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
